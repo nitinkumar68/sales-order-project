@@ -117,3 +117,4 @@ If GitHub access, authentication, or network service blocks a push, keep the wor
 ## Explain your project to another analyst
 
 Point to the file containing the price rule, the file containing one order's state and methods, the script to run, the input data, the usage notes, and the ignore rules. Then explain where a working edit, a staged change, a local commit, and the GitHub-hosted copy each live. Which one can a colleague see after a successful push?
+# sales-order-project
